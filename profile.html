@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect Horizon - Profile</title>
+  <link rel="stylesheet" href="dashboard_style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><img src="logo.png" alt="Connect Horizon Logo"></div>
+        <span class="brand-name">Connect Horizon</span>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="dashboard.html" class="menu-item">
+          <i class="fa-solid fa-chart-pie"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="profile.html" class="menu-item active">
+          <i class="fa-regular fa-user"></i>
+          <span>Profile</span>
+        </a>
+        <a href="attendance.html" class="menu-item">
+          <i class="fa-regular fa-calendar-check"></i>
+          <span>Attendance</span>
+        </a>
+        <a href="leaves.html" class="menu-item">
+          <i class="fa-regular fa-paper-plane"></i>
+          <span>Leave Requests</span>
+        </a>
+        <a href="signin.html" class="menu-item logout">
+          <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          <span>Logout</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <header class="content-header">
+        <div>
+          <span class="subtitle">ACCOUNT MANAGEMENT</span>
+          <h1 class="project-title">Employee Profile</h1>
+        </div>
+      </header>
+
+      <section class="widgets-grid" style="grid-template-columns: 1fr 2fr;">
+        <!-- Profile Brief -->
+        <div class="widget-card" style="text-align: center;">
+          <div style="width: 80px; height: 80px; background: #eeedfd; color: #5b50e6; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 700; margin: 0 auto 16px;">
+            JD
+          </div>
+          <h2 style="font-size: 18px; color: #12141d;">John Doe</h2>
+          <span style="font-size: 12px; color: #72778a;">Senior Software Engineer</span>
+          <div style="margin-top: 20px; border-top: 1px solid #eaedf3; padding-top: 16px; text-align: left; font-size: 13px;">
+            <p style="margin-bottom: 8px;"><strong>Employee ID:</strong> EMP-2026-084</p>
+            <p style="margin-bottom: 8px;"><strong>Department:</strong> Engineering</p>
+            <p style="margin-bottom: 8px;"><strong>Email:</strong> john.doe@horizon.com</p>
+            <p><strong>Joined Date:</strong> Jan 15, 2024</p>
+          </div>
+        </div>
+
+        <!-- Details Form -->
+        <div class="widget-card">
+          <div class="widget-header">
+            <h3>Personal Information</h3>
+          </div>
+          <form style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+            <div>
+              <label style="font-size: 12px; color: #8c91a2; font-weight: 600;">First Name</label>
+              <input type="text" value="John" style="width: 100%; padding: 10px; border: 1px solid #eaedf3; border-radius: 8px; margin-top: 4px;">
+            </div>
+            <div>
+              <label style="font-size: 12px; color: #8c91a2; font-weight: 600;">Last Name</label>
+              <input type="text" value="Doe" style="width: 100%; padding: 10px; border: 1px solid #eaedf3; border-radius: 8px; margin-top: 4px;">
+            </div>
+            <div>
+              <label style="font-size: 12px; color: #8c91a2; font-weight: 600;">Phone Number</label>
+              <input type="text" value="+1 (555) 019-2834" style="width: 100%; padding: 10px; border: 1px solid #eaedf3; border-radius: 8px; margin-top: 4px;">
+            </div>
+            <div>
+              <label style="font-size: 12px; color: #8c91a2; font-weight: 600;">Location</label>
+              <input type="text" value="New York, USA" style="width: 100%; padding: 10px; border: 1px solid #eaedf3; border-radius: 8px; margin-top: 4px;">
+            </div>
+            <div style="grid-column: span 2; margin-top: 10px;">
+              <button class="btn-punch punch-in" type="button" style="padding: 10px 20px;">Save Changes</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="legal-footer">By Sxid and team. Odoo Hackathon 2026</footer>
+    </main>
+  </div>
+
+</body>
+</html>

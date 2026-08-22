@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect Horizon - Employee Dashboard</title>
+  <link rel="stylesheet" href="dashboard_style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="app-container">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><img src="logo.png" alt="Connect Horizon Logo"></div>
+        <span class="brand-name">Connect Horizon</span>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="dashboard.html" class="menu-item active">
+          <i class="fa-solid fa-chart-pie"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="profile.html" class="menu-item">
+          <i class="fa-regular fa-user"></i>
+          <span>Profile</span>
+        </a>
+        <a href="attendance.html" class="menu-item">
+          <i class="fa-regular fa-calendar-check"></i>
+          <span>Attendance</span>
+        </a>
+        <a href="leaves.html" class="menu-item">
+          <i class="fa-regular fa-paper-plane"></i>
+          <span>Leave Requests</span>
+        </a>
+        <a href="signin_page/signin.html" class="menu-item logout">
+          <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          <span>Logout</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main-content">
+
+      <!-- Header Section -->
+      <header class="content-header">
+        <div>
+          <span class="subtitle">ACTIVE PROJECT</span>
+          <h1 class="project-title">Employee Portal & Overview</h1>
+        </div>
+
+        <!-- Punch In / Punch Out Widget -->
+        <div class="punch-control-bar">
+          <div class="punch-status">
+            <span class="status-dot online"></span>
+            <span class="status-text">Clocked In at <strong>09:00 AM</strong></span>
+          </div>
+          <div class="punch-actions">
+            <button class="btn-punch punch-in" disabled><i class="fa-solid fa-play"></i> Punch In</button>
+            <button class="btn-punch punch-out"><i class="fa-solid fa-stop"></i> Punch Out</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Top Attendance Metrics Bar -->
+      <section class="metrics-grid">
+        <div class="metric-card">
+          <span class="metric-label">Monthly Attendance</span>
+          <h2 class="metric-value">94%</h2>
+          <div class="metric-progress-line"><div class="line-fill" style="width: 94%;"></div></div>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-label">Days Present</span>
+          <h2 class="metric-value">18/19</h2>
+          <span class="metric-sub positive">+1 today</span>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-label">Punctuality Rate</span>
+          <h2 class="metric-value">96%</h2>
+          <span class="metric-sub">Target: 95%</span>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-label">Avg. Hours / Day</span>
+          <h2 class="metric-value">8.4h</h2>
+          <span class="metric-sub highlight">This Month</span>
+        </div>
+      </section>
+
+      <!-- Dashboard Cards Section -->
+      <section class="widgets-grid">
+
+        <!-- Recent Activities & Alerts Card -->
+        <div class="widget-card activity-widget">
+          <div class="widget-header">
+            <h3>Recent Activities & Alerts</h3>
+          </div>
+
+          <div class="activity-list">
+            <!-- Alert Item -->
+            <div class="activity-item alert-item">
+              <div class="activity-icon alert-icon">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+              </div>
+              <div class="activity-details">
+                <strong>Pending Action Required</strong>
+                <p>Submit monthly timesheet before 5:00 PM today.</p>
+              </div>
+              <span class="activity-time">10m ago</span>
+            </div>
+
+            <!-- Activity Item -->
+            <div class="activity-item">
+              <div class="activity-icon info-icon">
+                <i class="fa-regular fa-paper-plane"></i>
+              </div>
+              <div class="activity-details">
+                <strong>Leave Request Approved</strong>
+                <p>Your leave request for Aug 28 - Aug 30 has been granted.</p>
+              </div>
+              <span class="activity-time">2h ago</span>
+            </div>
+
+            <!-- Activity Item -->
+            <div class="activity-item">
+              <div class="activity-icon success-icon">
+                <i class="fa-solid fa-circle-check"></i>
+              </div>
+              <div class="activity-details">
+                <strong>Clock-In Verified</strong>
+                <p>Biometric check successfully matched at Main Gate.</p>
+              </div>
+              <span class="activity-time">09:00 AM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Monthly Attendance Concentric Ring Card -->
+        <div class="widget-card concentric-widget">
+          <div class="velocity-header">
+            <h3>Attendance per Month</h3>
+            <p>Concentric Activity Overview</p>
+          </div>
+
+          <div class="concentric-container">
+            <svg class="concentric-rings" viewBox="0 0 200 200">
+              <!-- Background tracks -->
+              <circle cx="100" cy="100" r="85" class="ring-bg"></circle>
+              <circle cx="100" cy="100" r="70" class="ring-bg"></circle>
+              <circle cx="100" cy="100" r="55" class="ring-bg"></circle>
+              <circle cx="100" cy="100" r="40" class="ring-bg"></circle>
+              <circle cx="100" cy="100" r="25" class="ring-bg"></circle>
+
+              <!-- Progress value rings -->
+              <circle cx="100" cy="100" r="85" class="ring-progress r1" stroke-dasharray="534" stroke-dashoffset="80"></circle>
+              <circle cx="100" cy="100" r="70" class="ring-progress r2" stroke-dasharray="440" stroke-dashoffset="100"></circle>
+              <circle cx="100" cy="100" r="55" class="ring-progress r3" stroke-dasharray="345" stroke-dashoffset="60"></circle>
+              <circle cx="100" cy="100" r="40" class="ring-progress r4" stroke-dasharray="251" stroke-dashoffset="40"></circle>
+              <circle cx="100" cy="100" r="25" class="ring-progress r5" stroke-dasharray="157" stroke-dashoffset="20"></circle>
+            </svg>
+
+            <div class="concentric-labels">
+              <span style="color: #9cb2ff;">May</span>
+              <span style="color: #7b9eff;">Apr</span>
+              <span style="color: #5986ff;">Mar</span>
+              <span style="color: #386eff;">Feb</span>
+              <span style="color: #ffffff;">Jan</span>
+            </div>
+          </div>
+
+          <div class="velocity-footer">
+            <div>
+              <span class="v-label">Avg Attendance</span>
+              <strong class="v-val">94.2%</strong>
+            </div>
+            <div>
+              <span class="v-label">Total Days</span>
+              <strong class="v-val">110 Days</strong>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <footer class="legal-footer">
+        By Sxid and team. Odoo Hackathon 2026
+      </footer>
+
+    </main>
+  </div>
+
+</body>
+</html>

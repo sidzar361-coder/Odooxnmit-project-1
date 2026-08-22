@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect Horizon - Attendance</title>
+  <link rel="stylesheet" href="dashboard_style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><img src="logo.png" alt="Connect Horizon Logo"></div>
+        <span class="brand-name">Connect Horizon</span>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="dashboard.html" class="menu-item">
+          <i class="fa-solid fa-chart-pie"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="profile.html" class="menu-item">
+          <i class="fa-regular fa-user"></i>
+          <span>Profile</span>
+        </a>
+        <a href="attendance.html" class="menu-item active">
+          <i class="fa-regular fa-calendar-check"></i>
+          <span>Attendance</span>
+        </a>
+        <a href="leaves.html" class="menu-item">
+          <i class="fa-regular fa-paper-plane"></i>
+          <span>Leave Requests</span>
+        </a>
+        <a href="signin_page\signin.html" class="menu-item logout">
+          <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          <span>Logout</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <header class="content-header">
+        <div>
+          <span class="subtitle">TIME TRACKING</span>
+          <h1 class="project-title">Attendance History</h1>
+        </div>
+      </header>
+
+      <!-- Attendance Table Card -->
+      <div class="widget-card">
+        <div class="widget-header">
+          <h3>Log Records - August 2026</h3>
+        </div>
+
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 13px;">
+          <thead>
+            <tr style="border-bottom: 2px solid #f0f2f7; color: #8c91a2;">
+              <th style="padding: 12px;">Date</th>
+              <th style="padding: 12px;">Punch In</th>
+              <th style="padding: 12px;">Punch Out</th>
+              <th style="padding: 12px;">Total Hours</th>
+              <th style="padding: 12px;">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid #eaedf3;">
+              <td style="padding: 12px; font-weight: 600;">Aug 22, 2026</td>
+              <td style="padding: 12px;">09:00 AM</td>
+              <td style="padding: 12px;">--:--</td>
+              <td style="padding: 12px;">In Progress</td>
+              <td style="padding: 12px;"><span style="background: #dcfce7; color: #16a34a; padding: 4px 10px; border-radius: 12px; font-weight: 600; font-size: 11px;">Present</span></td>
+            </tr>
+            <tr style="border-bottom: 1px solid #eaedf3;">
+              <td style="padding: 12px; font-weight: 600;">Aug 21, 2026</td>
+              <td style="padding: 12px;">08:55 AM</td>
+              <td style="padding: 12px;">05:30 PM</td>
+              <td style="padding: 12px;">8.5 hrs</td>
+              <td style="padding: 12px;"><span style="background: #dcfce7; color: #16a34a; padding: 4px 10px; border-radius: 12px; font-weight: 600; font-size: 11px;">On Time</span></td>
+            </tr>
+            <tr style="border-bottom: 1px solid #eaedf3;">
+              <td style="padding: 12px; font-weight: 600;">Aug 20, 2026</td>
+              <td style="padding: 12px;">09:15 AM</td>
+              <td style="padding: 12px;">05:45 PM</td>
+              <td style="padding: 12px;">8.5 hrs</td>
+              <td style="padding: 12px;"><span style="background: #fef3c7; color: #d97706; padding: 4px 10px; border-radius: 12px; font-weight: 600; font-size: 11px;">Late Arrival</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <footer class="legal-footer">By Sxid and team. Odoo Hackathon 2026</footer>
+    </main>
+  </div>
+
+</body>
+</html>
